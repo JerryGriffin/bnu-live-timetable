@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "BNU 收藏课程实时课表",
+  "version": "1.0.0",
+  "description": "将本研一体化教务系统“选择收藏课程”中收藏的课程汇总成周课表，收藏或取消收藏时实时更新。",
+  "content_scripts": [
+    {
+      "matches": ["https://ss.bnu.edu.cn/www/dd/home/index/zy_xsxk_xkym*"],
+      "js": ["timetable.js"],
+      "run_at": "document_start",
+      "all_frames": true,
+      "world": "MAIN"
+    }
+  ]
+}
